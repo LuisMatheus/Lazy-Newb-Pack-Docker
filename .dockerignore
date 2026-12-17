@@ -1,0 +1,5 @@
+# Only send files needed by the Dockerfile to the build engine.
+**
+!Dockerfile
+!entrypoint.py
+!xterm-wrapper

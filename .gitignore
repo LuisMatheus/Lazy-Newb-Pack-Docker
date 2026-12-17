@@ -1,0 +1,15 @@
+/data/
+/dados/
+/.agents/
+/.aws/
+/.codex/
+/.env
+/.env.*
+/.Xauthority
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.tmp
+*.swp
+*~
